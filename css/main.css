@@ -217,20 +217,71 @@ nav {
 
 .service-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 2.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.service-page .service-section {
+    --section-accent: var(--accent);
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem 1.25rem;
+    box-shadow: 0 3px 12px rgba(17, 17, 17, 0.05);
+}
+
+.service-page .service-category {
+    grid-column: 1 / -1;
+}
+
+.service-page .service-section:nth-child(1) {
+    --section-accent: var(--accent);
+}
+
+.service-page .service-section:nth-child(2) {
+    --section-accent: var(--accent);
+}
+
+.service-page .service-section:nth-child(3) {
+    --section-accent: var(--accent);
+}
+
+.service-page .service-section:nth-child(4) {
+    --section-accent: var(--accent);
+}
+
+.service-page .service-section:nth-child(5) {
+    --section-accent: var(--accent);
 }
 
 .service-page .service-card {
-    margin: 0 0 0 2rem;
+    margin: 0;
     padding: 0;
 }
 
 .service-page .service-section h2 {
     margin: 0 0 0.65rem;
     padding-left: 0.75rem;
-    border-left: 3px solid var(--accent);
+    border-left: 3px solid var(--section-accent);
     font-size: 1rem;
+}
+
+.service-page .service-subsections {
+    display: grid;
+    gap: 1.25rem;
+    margin-left: 0.75rem;
+}
+
+.service-page .service-subsection h3 {
+    margin: 0 0 0.45rem;
+    padding: 0 0 0 0.6rem;
+    border-left: 2px solid var(--section-accent);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.service-page .service-subsection .service-card {
+    margin-left: 0.75rem;
 }
 
 .service-page .service-card ul {
@@ -240,6 +291,9 @@ nav {
 }
 
 .service-page .service-card li {
+    position: relative;
+    padding-left: 0.9rem;
+    margin: 0;
     font-size: 0.95rem;
     color: var(--text);
     line-height: 1.55;
@@ -247,6 +301,17 @@ nav {
 
 .service-page .service-card li + li {
     margin-top: 0.55rem;
+}
+
+.service-page .service-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.58em;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--section-accent);
 }
 
 .post-header {
