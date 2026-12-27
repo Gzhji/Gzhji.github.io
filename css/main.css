@@ -44,13 +44,13 @@ nav {
 }
 
 .nav-content {
-    max-width: var(--max-width);
+    max-width: 110ch;
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
     gap: 24px;
-    padding: 18px 20px;
+    padding: 18px 0;
 }
 
 .nav-content a {
@@ -789,6 +789,7 @@ footer a:hover {
     .nav-content {
         justify-content: center;
         gap: 16px;
+        padding: 18px;
     }
 
     .container {
