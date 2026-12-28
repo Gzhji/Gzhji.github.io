@@ -124,14 +124,23 @@ nav {
 }
 
 .teaching-page .no-gap > h3 {
+    margin: 0 0 0.65rem;
     padding-left: 0.75rem;
     border-left: 3px solid var(--accent);
 }
 
+.teaching-page .no-gap {
+    padding: 1.1rem 1.25rem 1.25rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(17, 17, 17, 0.05);
+}
+
 .teaching-page .no-gap > p.muted {
-    padding: 1rem;
-    background: #f5f5f5;
-    border-radius: 8px;
+    margin: 0 0 0.85rem;
+    padding: 0;
+    color: var(--muted);
 }
 
 .team-page .lab-intro > p {
@@ -177,9 +186,11 @@ nav {
 
 .team-page .research-area {
     margin: 0;
-    padding: 1rem;
-    background: #f5f5f5;
-    border-radius: 8px;
+    padding: 1.1rem 1.25rem 1.25rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(17, 17, 17, 0.05);
 }
 
 .team-page h4 {
@@ -187,11 +198,11 @@ nav {
 }
 
 .team-page .former-member-heading {
-    display: inline-block;
-    margin: 0 0 0.25rem;
-    padding: 0.35rem 0.75rem;
-    background: #f5f5f5;
-    border-radius: 8px;
+    display: block;
+    margin: 0 0 0.45rem;
+    padding: 0 0 0 0.6rem;
+    border-left: 2px solid var(--accent);
+    font-size: 0.95rem;
 }
 
 .team-page .former-member-heading + .former-member-list {
